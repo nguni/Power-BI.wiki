@@ -12,5 +12,5 @@ This page details the analysis performed on the AdventureWorks dataset using Pow
 
 ## Resources
 
-- [GitHub Repository](https://github.com/yourusername/adventureworks-powerbi-analysis)
+- [GitHub Repository](https://github.com/nguni/Power-BI/)
 - [Data Source](https://docs.microsoft.com/en-us/sql/samples/adventureworks?view=sql-server-ver15)
